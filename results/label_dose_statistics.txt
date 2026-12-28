@@ -1,0 +1,107 @@
+Mean
+                             w  tuar_auc  tuar_clean  tuev_auc  tuev_unit  tuev_complete  tuev_any  vepi_complete  vepi_any  vepi_normal
+score           dose                                                                                                                    
+plain           0          0.0      90.9        13.9      95.7       38.6           12.2      52.8           42.7      94.5         44.9
+pathology-aware 0          0.3      90.3        14.9      95.7       26.5            7.3      44.0           30.6      89.9         40.8
+plain           10         0.0      91.4        13.3      95.7       26.4            5.5      37.0           39.8      94.0         45.8
+pathology-aware 10         0.3      90.5        14.6      95.8       18.2            3.5      28.0           29.2      88.5         42.4
+plain           25         0.0      91.0        14.3      95.7       29.4            4.6      36.1           42.6      95.2         45.5
+pathology-aware 25         0.4      89.7        16.9      95.7       13.9            1.8      23.9           23.9      87.3         39.3
+plain           50         0.0      91.1        14.0      96.0       22.5            3.7      29.6           37.5      94.7         44.4
+pathology-aware 50         0.2      90.2        15.6      96.0       14.6            1.6      22.9           26.3      89.9         41.0
+plain           100        0.0      90.9        14.2      95.8       13.9            1.5      21.2           35.8      92.2         43.4
+pathology-aware 100        0.2      89.9        16.2      95.7        6.4            0.6      13.7           25.0      87.5         39.8
+plain           TUAR-only  0.0      90.8        14.4      95.7       46.0           15.8      54.0           46.9      93.6         43.1
+
+SD over folds
+                             w  tuar_auc  tuar_clean  tuev_auc  tuev_unit  tuev_complete  tuev_any  vepi_complete  vepi_any  vepi_normal
+score           dose                                                                                                                    
+plain           0          0.0       1.3         3.0       0.7       14.7            7.1      11.4           10.9       3.2          7.1
+pathology-aware 0          0.2       1.1         2.2       0.8       11.9            4.4       7.7            8.9       7.5          5.8
+plain           10         0.0       0.9         2.6       0.6       11.8            5.8       7.7            8.2       3.2          7.3
+pathology-aware 10         0.2       0.9         3.0       0.4       14.6            4.1      13.3           12.6       7.9          7.7
+plain           25         0.0       1.1         3.4       0.7       12.7            3.7       9.4           11.0       6.1          7.3
+pathology-aware 25         0.1       1.6         4.7       0.7        9.4            1.0      10.3            9.6      10.0          7.4
+plain           50         0.0       1.2         2.7       0.6       13.0            4.5      13.1           15.8       2.8          7.3
+pathology-aware 50         0.2       1.6         3.8       0.6        9.1            1.7      11.5           13.9       4.4          6.8
+plain           100        0.0       0.9         3.5       0.4        8.7            1.4       6.5           13.9       5.2          6.1
+pathology-aware 100        0.2       1.5         4.4       0.4        2.7            0.3       5.3           11.1       7.1          5.5
+plain           TUAR-only  0.0       1.1         2.6       0.3        8.8            8.5      12.6            9.9       4.9          6.1
+
+Spearman per fold
+          score  fold  tuev_complete  vepi_complete  tuar_auc  tuar_clean
+pathology-aware     1          -1.00           -0.9      -0.9         0.7
+pathology-aware     2          -0.97           -0.8      -0.1         0.6
+pathology-aware     3          -0.30           -0.1      -0.3         0.3
+pathology-aware     4          -0.90           -0.2       0.5        -0.1
+pathology-aware     5          -1.00           -0.1       0.3         0.0
+          plain     1          -0.90           -0.6      -0.4         0.8
+          plain     2          -1.00           -0.9       0.3         0.3
+          plain     3          -0.60           -0.3      -0.6         0.7
+          plain     4          -0.60           -0.6       0.8        -0.1
+          plain     5          -0.30            0.3       0.3        -0.4
+
+Bootstrap
+ set metric           score      comparison    value       lo       hi      p  p_holm
+tuev   lost       TUAR-only       TUAR-only  15.7783   8.6580  23.5108    NaN     NaN
+tuev   lost pathology-aware               0   7.3113   4.3208  10.5012    NaN     NaN
+tuev   lost pathology-aware              10   3.5142   1.5035   5.9358    NaN     NaN
+tuev   lost pathology-aware             100   0.5896   0.1000   1.3885    NaN     NaN
+tuev   lost pathology-aware              25   1.8160   0.7865   3.1302    NaN     NaN
+tuev   lost pathology-aware              50   1.5566   0.7250   2.5483    NaN     NaN
+tuev   lost           plain               0  12.1698   7.0710  17.4819    NaN     NaN
+tuev   lost           plain              10   5.4717   2.6389   8.5850    NaN     NaN
+tuev   lost           plain             100   1.5094   0.5405   2.6474    NaN     NaN
+tuev   lost           plain              25   4.6226   2.4942   6.7702    NaN     NaN
+tuev   lost           plain              50   3.6557   1.7187   5.7143    NaN     NaN
+tuev   lost pathology-aware          10 - 0  -3.7972  -6.7753  -1.4437 0.0002  0.0004
+tuev   lost pathology-aware          25 - 0  -5.4953  -7.9869  -3.0982 0.0001  0.0004
+tuev   lost pathology-aware          50 - 0  -5.7547  -8.2910  -3.3084 0.0001  0.0004
+tuev   lost pathology-aware         100 - 0  -6.7217  -9.5624  -4.0476 0.0001  0.0004
+tuev   lost pathology-aware         0 - 100   6.7217   4.0476   9.5624 0.0001  0.0004
+tuev   lost pathology-aware        10 - 100   2.9245   1.2111   5.1360 0.0001  0.0004
+tuev   lost pathology-aware        25 - 100   1.2264   0.6190   1.9094 0.0001  0.0004
+tuev   lost pathology-aware        50 - 100   0.9670   0.5082   1.4640 0.0001  0.0004
+tuev   lost pathology-aware   0 - TUAR-only  -8.4670 -14.9055  -3.1638 0.0002     NaN
+tuev   lost pathology-aware 100 - TUAR-only -15.1887 -22.8419  -8.1321 0.0001     NaN
+tuev   lost           plain          10 - 0  -6.6981 -11.0782  -3.1833 0.0001  0.0004
+tuev   lost           plain          25 - 0  -7.5472 -11.6392  -3.6309 0.0001  0.0004
+tuev   lost           plain          50 - 0  -8.5142 -13.0680  -4.6481 0.0001  0.0004
+tuev   lost           plain         100 - 0 -10.6604 -15.6019  -5.8682 0.0001  0.0004
+tuev   lost           plain         0 - 100  10.6604   5.8682  15.6019 0.0001  0.0004
+tuev   lost           plain        10 - 100   3.9623   1.7105   6.5651 0.0001  0.0004
+tuev   lost           plain        25 - 100   3.1132   1.7213   4.5230 0.0001  0.0004
+tuev   lost           plain        50 - 100   2.1462   0.7389   3.7932 0.0002  0.0004
+tuev   lost           plain   0 - TUAR-only  -3.6085  -9.2236   1.3691 0.1844     NaN
+tuev   lost           plain 100 - TUAR-only -14.2689 -21.7442  -7.4545 0.0001     NaN
+vepi   lost       TUAR-only       TUAR-only  46.9318  22.9579  67.4859    NaN     NaN
+vepi   lost pathology-aware               0  30.6350  11.0408  49.3135    NaN     NaN
+vepi   lost pathology-aware              10  29.2324  12.3955  46.0992    NaN     NaN
+vepi   lost pathology-aware             100  25.0374   9.2579  41.5402    NaN     NaN
+vepi   lost pathology-aware              25  23.9427   9.1390  40.5272    NaN     NaN
+vepi   lost pathology-aware              50  26.2989  10.8069  42.6168    NaN     NaN
+vepi   lost           plain               0  42.7411  19.9513  63.1194    NaN     NaN
+vepi   lost           plain              10  39.8161  19.1257  58.4530    NaN     NaN
+vepi   lost           plain             100  35.7965  17.0024  53.3505    NaN     NaN
+vepi   lost           plain              25  42.5871  22.4404  60.2752    NaN     NaN
+vepi   lost           plain              50  37.4984  19.2930  54.5181    NaN     NaN
+vepi   lost pathology-aware          10 - 0  -1.4026  -5.6061   2.2003 0.7044  0.7044
+vepi   lost pathology-aware          25 - 0  -6.6923 -13.8153  -1.5391 0.0001  0.0004
+vepi   lost pathology-aware          50 - 0  -4.3361  -9.7996  -0.0060 0.0490  0.0980
+vepi   lost pathology-aware         100 - 0  -5.5976 -10.4747  -1.5204 0.0001  0.0004
+vepi   lost pathology-aware         0 - 100   5.5976   1.5204  10.4747 0.0001  0.0004
+vepi   lost pathology-aware        10 - 100   4.1950   2.5835   5.9445 0.0001  0.0004
+vepi   lost pathology-aware        25 - 100  -1.0947  -3.3967   0.5886 0.4854  0.4854
+vepi   lost pathology-aware        50 - 100   1.2615   0.5222   2.2076 0.0004  0.0008
+vepi   lost pathology-aware   0 - TUAR-only -16.2968 -24.0103  -8.7851 0.0001     NaN
+vepi   lost pathology-aware 100 - TUAR-only -21.8944 -32.6351 -10.6790 0.0001     NaN
+vepi   lost           plain          10 - 0  -2.9250  -6.5953   0.7097 0.1512  0.3024
+vepi   lost           plain          25 - 0  -0.1539  -5.3042   3.8844 0.9906  0.9906
+vepi   lost           plain          50 - 0  -5.2427 -11.6160   0.0584 0.0598  0.1794
+vepi   lost           plain         100 - 0  -6.9446 -12.2570  -2.1711 0.0001  0.0004
+vepi   lost           plain         0 - 100   6.9446   2.1711  12.2570 0.0001  0.0004
+vepi   lost           plain        10 - 100   4.0197   1.5681   6.3072 0.0008  0.0016
+vepi   lost           plain        25 - 100   6.7907   3.9896  10.2435 0.0001  0.0004
+vepi   lost           plain        50 - 100   1.7019   0.2211   3.3735 0.0272  0.0272
+vepi   lost           plain   0 - TUAR-only  -4.1907  -7.1792  -1.6374 0.0002     NaN
+vepi   lost           plain 100 - TUAR-only -11.1353 -17.8168  -4.1420 0.0001     NaN

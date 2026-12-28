@@ -1,0 +1,23 @@
+Spread of the reference CNN over training runs 1-3 and folds 1-5
+    model             metric   mean  sd_runs_within_fold  sd_folds_within_run                run_means
+    joint           tuev_R_P 0.0705               0.0320               0.0337 0.0643 / 0.0778 / 0.0694
+    joint        ev_complete 0.0099               0.0093               0.0107 0.0059 / 0.0123 / 0.0116
+    joint             ev_any 0.1480               0.0665               0.0773 0.1373 / 0.1623 / 0.1446
+    joint tuar_auc_art_clean 0.8988               0.0057               0.0193 0.8995 / 0.8991 / 0.8976
+    joint   pm_auc_art_clean 0.8890               0.0084               0.0111 0.8859 / 0.8951 / 0.8859
+TUAR-only           tuev_R_P 0.5079               0.0828               0.0844 0.4601 / 0.5376 / 0.5261
+TUAR-only        ev_complete 0.2065               0.0723               0.0789 0.1578 / 0.2590 / 0.2028
+TUAR-only             ev_any 0.6161               0.1061               0.1115 0.5403 / 0.6894 / 0.6186
+TUAR-only tuar_auc_art_clean 0.9075               0.0040               0.0131 0.9078 / 0.9054 / 0.9092
+TUAR-only   pm_auc_art_clean 0.8986               0.0069               0.0076 0.8962 / 0.9021 / 0.8974
+
+TUEV events (%), joint - TUAR-only, patient bootstrap (B = 10000)
+     metric                 run   joint  tuar_only     diff    ci_lo    ci_hi  p_boot
+   complete                   1  0.5896    15.7783 -15.1887 -22.8419  -8.1321  0.0001
+   complete                   2  1.2264    25.8962 -24.6698 -34.1316 -15.1895  0.0001
+   complete                   3  1.1557    20.2830 -19.1274 -30.6640  -9.7947  0.0001
+   complete random run per fold  0.9906    20.6525 -19.6619 -30.9133  -9.9391  0.0001
+any-channel                   1 13.7264    54.0330 -40.3066 -47.8584 -31.3101  0.0001
+any-channel                   2 16.2264    68.9387 -52.7123 -58.1690 -46.7045  0.0001
+any-channel                   3 14.4575    61.8632 -47.4057 -53.7587 -39.9257  0.0001
+any-channel random run per fold 14.8035    61.6116 -46.8082 -58.1458 -34.2784  0.0001

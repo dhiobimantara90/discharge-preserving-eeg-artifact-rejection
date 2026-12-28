@@ -1,0 +1,41 @@
+Artifact units removed by the alternative rule: 4.1% (all architectures and folds)
+
+Means over five folds
+                                           n_art_alt  auc_art_clean_main  auc_art_path_main  R_P_main  auc_art_clean_alt  auc_art_path_alt  R_P_alt
+score           arch            training                                                                                                           
+plain           CNN             TUAR-only   243587.8               0.908              0.857     0.248              0.909             0.859    0.239
+pathology-aware CNN             TUAR-only   243587.8               0.894              0.854     0.257              0.895             0.856    0.247
+plain           CNN             joint       243587.8               0.909              0.882     0.186              0.911             0.885    0.180
+pathology-aware CNN             joint       243587.8               0.899              0.898     0.142              0.903             0.902    0.132
+plain           CNN-transformer TUAR-only   243587.8               0.926              0.890     0.165              0.928             0.894    0.154
+pathology-aware CNN-transformer TUAR-only   243587.8               0.926              0.890     0.165              0.928             0.894    0.155
+plain           CNN-transformer joint       243587.8               0.921              0.887     0.155              0.923             0.890    0.150
+pathology-aware CNN-transformer joint       243587.8               0.914              0.906     0.137              0.917             0.910    0.130
+plain           EEGNet          TUAR-only   243587.8               0.905              0.869     0.230              0.907             0.872    0.222
+pathology-aware EEGNet          TUAR-only   243587.8               0.905              0.869     0.230              0.906             0.872    0.222
+plain           EEGNet          joint       243587.8               0.894              0.874     0.207              0.897             0.877    0.199
+pathology-aware EEGNet          joint       243587.8               0.885              0.893     0.160              0.889             0.898    0.151
+plain           ShallowConvNet  TUAR-only   243587.8               0.913              0.883     0.184              0.914             0.886    0.179
+pathology-aware ShallowConvNet  TUAR-only   243587.8               0.913              0.883     0.184              0.914             0.886    0.179
+plain           ShallowConvNet  joint       243587.8               0.910              0.884     0.178              0.912             0.886    0.174
+pathology-aware ShallowConvNet  joint       243587.8               0.902              0.902     0.149              0.905             0.905    0.143
+plain           EEG Conformer   TUAR-only   243587.8               0.906              0.910     0.143              0.911             0.915    0.131
+pathology-aware EEG Conformer   TUAR-only   243587.8               0.906              0.909     0.143              0.910             0.914    0.132
+plain           EEG Conformer   joint       243587.8               0.895              0.875     0.206              0.898             0.878    0.202
+pathology-aware EEG Conformer   joint       243587.8               0.884              0.887     0.173              0.889             0.891    0.168
+
+Joint minus TUAR-only, R_P on TUAR seizure units
+                                 R_P_main  R_P_alt
+score           arch                              
+plain           CNN                -0.062   -0.059
+pathology-aware CNN                -0.115   -0.114
+plain           CNN-transformer    -0.009   -0.004
+pathology-aware CNN-transformer    -0.028   -0.025
+plain           EEGNet             -0.023   -0.023
+pathology-aware EEGNet             -0.070   -0.072
+plain           ShallowConvNet     -0.006   -0.005
+pathology-aware ShallowConvNet     -0.036   -0.036
+plain           EEG Conformer       0.064    0.070
+pathology-aware EEG Conformer       0.029    0.036
+
+max |alt - main|: AUROC art-clean 0.015, AUROC art-path 0.016, R_P 0.039
