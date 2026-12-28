@@ -1,0 +1,15 @@
+Per-fold means +- SD (5 folds)
+                          w         tuev_R_P         tuev_auc_art_path         tuar_auc_art_clean         tuev_auc_art_clean         pm_auc_art_clean         tuar_family_auc        
+                       mean     std     mean     std              mean     std               mean     std               mean     std             mean     std            mean     std
+model                                                                                                                                                                                
+no partial-label term  0.20  0.1118   0.0658  0.0308            0.9489  0.0265             0.9013  0.0142             0.9577  0.0026           0.8911  0.0131          0.8443  0.0655
+proposed               0.25  0.1768   0.0643  0.0270            0.9477  0.0187             0.8995  0.0145             0.9569  0.0043           0.8859  0.0121          0.8111  0.1004
+
+Event level (%), patient bootstrap
+                            metric                    model   value   ci_lo   ci_hi  p_boot
+   TUEV events, complete rejection                 proposed  0.5896  0.1000  1.3885     NaN
+   TUEV events, complete rejection    no partial-label term  0.6604  0.1624  1.2473     NaN
+   TUEV events, complete rejection DIFF ablation - proposed     NaN -0.4334  0.6129  0.8590
+TUEV events, any-channel rejection                 proposed 13.7264  8.0041 19.4408     NaN
+TUEV events, any-channel rejection    no partial-label term 12.9953  7.8355 18.0852     NaN
+TUEV events, any-channel rejection DIFF ablation - proposed     NaN -2.0844  0.6739  0.3466

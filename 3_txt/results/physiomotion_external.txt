@@ -1,0 +1,51 @@
+Means over five folds
+                        w     thr  pm_sens  pm_clean  pm_auc
+arch      model                                             
+cnn       TUAR-only  0.00   0.365    0.796     0.177   0.896
+          joint      0.25   0.355    0.790     0.180   0.886
+conformer TUAR-only  0.00   0.333    0.753     0.212   0.853
+          joint      0.15   0.358    0.811     0.304   0.836
+eegnet    TUAR-only  0.00   0.381    0.744     0.189   0.863
+          joint      0.25   0.366    0.735     0.247   0.831
+energy    hf          NaN   7.340    0.689     0.230   0.808
+          maxabs      NaN  31.681    0.844     0.233   0.888
+main      TUAR-only  0.00   0.380    0.758     0.129   0.909
+          joint      0.15   0.400    0.762     0.131   0.898
+peh       peh         NaN   0.189    0.805     0.187   0.895
+shallow   TUAR-only  0.00   0.393    0.720     0.169   0.867
+          joint      0.30   0.380    0.734     0.211   0.855
+
+SD over folds
+                         w    thr  pm_sens  pm_clean  pm_auc
+arch      model                                             
+cnn       TUAR-only  0.000  0.027    0.059     0.034   0.009
+          joint      0.177  0.043    0.052     0.025   0.012
+conformer TUAR-only  0.000  0.045    0.085     0.071   0.012
+          joint      0.137  0.044    0.040     0.070   0.010
+eegnet    TUAR-only  0.000  0.026    0.057     0.039   0.008
+          joint      0.000  0.032    0.095     0.087   0.014
+energy    hf           NaN  0.310    0.055     0.049   0.000
+          maxabs       NaN  1.834    0.022     0.031   0.000
+main      TUAR-only  0.000  0.060    0.079     0.044   0.013
+          joint      0.137  0.048    0.078     0.039   0.009
+peh       peh          NaN  0.338    0.057     0.044   0.006
+shallow   TUAR-only  0.000  0.025    0.044     0.024   0.013
+          joint      0.112  0.023    0.100     0.069   0.016
+
+Differences
+set metric      arch                  model   value   ci_lo   ci_hi  p_boot  p_holm
+ pm   sens       cnn DIFF joint - TUAR-only -0.0067 -0.0129 -0.0007  0.0272  0.0816
+ pm   sens      main DIFF joint - TUAR-only  0.0043 -0.0019  0.0102  0.1820  0.3640
+ pm   sens    eegnet DIFF joint - TUAR-only -0.0089 -0.0248  0.0075  0.2804  0.3640
+ pm   sens   shallow DIFF joint - TUAR-only  0.0145  0.0058  0.0231  0.0016  0.0064
+ pm   sens conformer DIFF joint - TUAR-only  0.0575  0.0364  0.0808  0.0001  0.0005
+ pm  clean       cnn DIFF joint - TUAR-only  0.0025 -0.0026  0.0079  0.3656  0.7312
+ pm  clean      main DIFF joint - TUAR-only  0.0020 -0.0079  0.0119  0.7044  0.7312
+ pm  clean    eegnet DIFF joint - TUAR-only  0.0580  0.0368  0.0805  0.0001  0.0005
+ pm  clean   shallow DIFF joint - TUAR-only  0.0418  0.0222  0.0650  0.0001  0.0005
+ pm  clean conformer DIFF joint - TUAR-only  0.0925  0.0585  0.1287  0.0001  0.0005
+ pm    auc       cnn DIFF joint - TUAR-only -0.0103 -0.0154 -0.0055  0.0001  0.0005
+ pm    auc      main DIFF joint - TUAR-only -0.0111 -0.0178 -0.0052  0.0002  0.0005
+ pm    auc    eegnet DIFF joint - TUAR-only -0.0317 -0.0439 -0.0208  0.0001  0.0005
+ pm    auc   shallow DIFF joint - TUAR-only -0.0120 -0.0229 -0.0034  0.0036  0.0036
+ pm    auc conformer DIFF joint - TUAR-only -0.0172 -0.0277 -0.0070  0.0001  0.0005
