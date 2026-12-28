@@ -1,0 +1,185 @@
+part,arch,measure,value,lo,hi
+A PhysioMotion AUROC,cnn,all: tuar -> masked,-0.005583977965972431,-0.008696692821937116,-0.0024793661218367154
+A PhysioMotion AUROC,cnn,eye: tuar -> masked,0.0010895606131625657,-0.003157383451332574,0.005844732638629352
+A PhysioMotion AUROC,cnn,head: tuar -> masked,-0.005427638116463074,-0.008354977437589974,-0.0027972863129973693
+A PhysioMotion AUROC,cnn,all: masked -> plain,0.0011522986406486968,-0.0016731141110212539,0.004236884497907933
+A PhysioMotion AUROC,cnn,eye: masked -> plain,-0.013292929606197212,-0.01757644498227624,-0.009070210137486571
+A PhysioMotion AUROC,cnn,head: masked -> plain,0.012321215110261075,0.008399894801051813,0.016402487047995566
+A PhysioMotion AUROC,cnn,all: tuar -> plain,-0.004431679325323734,-0.008225379850428396,-0.0006304505929245393
+A PhysioMotion AUROC,cnn,eye: tuar -> plain,-0.012203368993034647,-0.016995099424891632,-0.007418173560866068
+A PhysioMotion AUROC,cnn,head: tuar -> plain,0.006893576993798001,0.0025915086164564395,0.011149661981663736
+A PhysioMotion AUROC,cnn,all: plain -> chosen,-0.005865762391276674,-0.00782241990980155,-0.004028145391671689
+A PhysioMotion AUROC,cnn,eye: plain -> chosen,-0.015014489351235949,-0.018283003192304675,-0.011729344056886639
+A PhysioMotion AUROC,cnn,head: plain -> chosen,0.00039575277444425794,-0.0015645153037355003,0.0022179920519507282
+A PhysioMotion AUROC,cnn,all: tuar -> chosen,-0.010297441716600408,-0.015357869604580512,-0.005545210369420681
+A PhysioMotion AUROC,cnn,eye: tuar -> chosen,-0.027217858344270596,-0.03446667859779475,-0.020182664285686863
+A PhysioMotion AUROC,cnn,head: tuar -> chosen,0.007289329768242259,0.001958667099204864,0.012436286690572307
+A PhysioMotion AUROC,main,all: tuar -> masked,-0.006360752710597772,-0.012847550324175838,-0.00029225215014131226
+A PhysioMotion AUROC,main,eye: tuar -> masked,0.008009755084160686,0.0018819900024155958,0.014575055590396659
+A PhysioMotion AUROC,main,head: tuar -> masked,-0.021802839571134713,-0.0311357844035376,-0.013327625358488594
+A PhysioMotion AUROC,main,all: masked -> plain,-0.002303309029939804,-0.007138073595249056,0.0023333939608102925
+A PhysioMotion AUROC,main,eye: masked -> plain,-0.01191415699842946,-0.01785559844333644,-0.006217401976189736
+A PhysioMotion AUROC,main,head: masked -> plain,0.010886171966633995,0.004337240712138915,0.017644610979165608
+A PhysioMotion AUROC,main,all: tuar -> plain,-0.008664061740537576,-0.015129966412506676,-0.0025265513413773575
+A PhysioMotion AUROC,main,eye: tuar -> plain,-0.0039044019142687736,-0.009529499594256413,0.001837755372675771
+A PhysioMotion AUROC,main,head: tuar -> plain,-0.010916667604500718,-0.021216130633553897,-1.893527774165413e-05
+A PhysioMotion AUROC,main,all: plain -> chosen,-0.0024824391463670326,-0.0040528809702671,-0.0007452375108980105
+A PhysioMotion AUROC,main,eye: plain -> chosen,-0.004985991915582355,-0.006824964237156864,-0.0030335937265143446
+A PhysioMotion AUROC,main,head: plain -> chosen,-0.0014188734933423541,-0.003701192288609331,0.0010647535588113263
+A PhysioMotion AUROC,main,all: tuar -> chosen,-0.011146500886904609,-0.017831089568241427,-0.005181772036233079
+A PhysioMotion AUROC,main,eye: tuar -> chosen,-0.008890393829851129,-0.014982301003419579,-0.0029121637020109135
+A PhysioMotion AUROC,main,head: tuar -> chosen,-0.012335541097843072,-0.02263599505474029,-0.0022393973081862033
+A PhysioMotion AUROC,eegnet,all: tuar -> plain,-0.027954003424378038,-0.03839730116363819,-0.018016243433402683
+A PhysioMotion AUROC,eegnet,eye: tuar -> plain,-0.04708271596970126,-0.06306477373006256,-0.033035830138357314
+A PhysioMotion AUROC,eegnet,head: tuar -> plain,-0.03724031865862276,-0.048283423791245755,-0.025863595098408857
+A PhysioMotion AUROC,eegnet,all: plain -> chosen,-0.003741528938943972,-0.006051826894454803,-0.0018158616185689179
+A PhysioMotion AUROC,eegnet,eye: plain -> chosen,-0.008959875989314914,-0.012090641952575967,-0.0064371541556544265
+A PhysioMotion AUROC,eegnet,head: plain -> chosen,-0.003521989772284906,-0.006172829062628801,-0.0011771321233311055
+A PhysioMotion AUROC,eegnet,all: tuar -> chosen,-0.03169553236332201,-0.04385847317654573,-0.020778124118859525
+A PhysioMotion AUROC,eegnet,eye: tuar -> chosen,-0.056042591959016175,-0.07471135718604009,-0.04022113391169682
+A PhysioMotion AUROC,eegnet,head: tuar -> chosen,-0.04076230843090767,-0.053037461344805664,-0.028425269708350086
+A PhysioMotion AUROC,shallow,all: tuar -> plain,-0.00319155587574671,-0.011429981780426788,0.003887293345881929
+A PhysioMotion AUROC,shallow,eye: tuar -> plain,-0.0097436282702128,-0.019901535000948968,-0.0008063273656951134
+A PhysioMotion AUROC,shallow,head: tuar -> plain,0.0016974454149217832,-0.008371193762617371,0.011280634367161974
+A PhysioMotion AUROC,shallow,all: plain -> chosen,-0.008829020238875662,-0.012193642441565896,-0.0059899230451105736
+A PhysioMotion AUROC,shallow,eye: plain -> chosen,-0.012415585895697134,-0.016719006834097095,-0.00900594071064143
+A PhysioMotion AUROC,shallow,head: plain -> chosen,-0.01461330540465533,-0.018994324202063113,-0.010777405322385438
+A PhysioMotion AUROC,shallow,all: tuar -> chosen,-0.012020576114622372,-0.022909182656803986,-0.0033844924853416634
+A PhysioMotion AUROC,shallow,eye: tuar -> chosen,-0.022159214165909935,-0.03562869854629761,-0.011391908710511907
+A PhysioMotion AUROC,shallow,head: tuar -> chosen,-0.012915859989733547,-0.026248833860516147,-0.0009073389254346457
+A PhysioMotion AUROC,conformer,all: tuar -> plain,-0.014361403910593262,-0.02437114312906846,-0.004025147022242129
+A PhysioMotion AUROC,conformer,eye: tuar -> plain,-0.010789312367739612,-0.022640050212645976,0.001246669724437662
+A PhysioMotion AUROC,conformer,head: tuar -> plain,-0.02127326756123804,-0.041941356737299956,-0.0012074147383501056
+A PhysioMotion AUROC,conformer,all: plain -> chosen,-0.0028142633072876233,-0.004758243501604459,-0.0007229380571759954
+A PhysioMotion AUROC,conformer,eye: plain -> chosen,-0.003217437344530061,-0.005163917593243533,-0.0010437320199000043
+A PhysioMotion AUROC,conformer,head: plain -> chosen,-0.003696290500487809,-0.006520468231730439,-0.0011010855461187669
+A PhysioMotion AUROC,conformer,all: tuar -> chosen,-0.017175667217880886,-0.027711181604494876,-0.006986037451865207
+A PhysioMotion AUROC,conformer,eye: tuar -> chosen,-0.014006749712269673,-0.025919144852252444,-0.0022136739110764857
+A PhysioMotion AUROC,conformer,head: tuar -> chosen,-0.02496955806172585,-0.0467349762231275,-0.0046348016621244595
+B amplitude,,"median amplitude, focal events",87.4375,,
+B amplitude,,"median amplitude, generalized events",217.375,,
+B amplitude,cnn,TUAR-only: units without discharges under 20 uV rejected (%),2.4200898791062726,,
+B amplitude,cnn,TUAR-only: units without discharges of 120 uV or more rejected (%),98.2931933694316,,
+B amplitude,cnn,TUAR-only: units without discharges rejected (%),43.09446465696466,,
+B amplitude,cnn,TUAR-only: clean TUAR units rejected (%),16.193777172225303,,
+B amplitude,cnn,"TUAR-only: clean TUAR units rejected, vEpiSet amplitudes (%)",50.220807203727716,,
+B amplitude,cnn,TUAR-only: median amplitude of rejected events,251.0625,,
+B amplitude,cnn,TUAR-only: median amplitude of kept events,69.04374694824219,,
+B amplitude,cnn,joint: units without discharges under 20 uV rejected (%),3.7144755997215015,,
+B amplitude,cnn,joint: units without discharges of 120 uV or more rejected (%),96.81759293093712,,
+B amplitude,cnn,joint: units without discharges rejected (%),39.7735446985447,,
+B amplitude,cnn,joint: clean TUAR units rejected (%),16.039113672812164,,
+B amplitude,cnn,"joint: clean TUAR units rejected, vEpiSet amplitudes (%)",45.69800342114014,,
+B amplitude,cnn,joint: median amplitude of rejected events,302.07501220703125,,
+B amplitude,cnn,joint: median amplitude of kept events,93.77812194824219,,
+"C vEpiSet complete rejection, equal volume",cnn,base -> plain,-10.536668804789386,-16.540827412335876,-4.241445760175106
+"C vEpiSet complete rejection, equal volume",cnn,base -> chosen,-17.861877271755393,-27.063614589262,-8.192038257510074
+"C vEpiSet complete rejection, equal volume",cnn,plain -> chosen,-7.325208466966007,-10.679893038013411,-3.726954454589656
+B amplitude,main,TUAR-only: units without discharges under 20 uV rejected (%),4.739224001519084,,
+B amplitude,main,TUAR-only: units without discharges of 120 uV or more rejected (%),96.94316181111517,,
+B amplitude,main,TUAR-only: units without discharges rejected (%),42.629599792099796,,
+B amplitude,main,TUAR-only: clean TUAR units rejected (%),12.653513261313082,,
+B amplitude,main,"TUAR-only: clean TUAR units rejected, vEpiSet amplitudes (%)",41.22574897142069,,
+B amplitude,main,TUAR-only: median amplitude of rejected events,203.625,,
+B amplitude,main,TUAR-only: median amplitude of kept events,57.60625076293945,,
+B amplitude,main,joint: units without discharges under 20 uV rejected (%),5.629786695360465,,
+B amplitude,main,joint: units without discharges of 120 uV or more rejected (%),93.02129355878151,,
+B amplitude,main,joint: units without discharges rejected (%),36.525805613305614,,
+B amplitude,main,joint: clean TUAR units rejected (%),12.509603756646415,,
+B amplitude,main,"joint: clean TUAR units rejected, vEpiSet amplitudes (%)",40.17961355494564,,
+B amplitude,main,joint: median amplitude of rejected events,276.54998779296875,,
+B amplitude,main,joint: median amplitude of kept events,77.203125,,
+"C vEpiSet complete rejection, equal volume",main,base -> plain,-7.757109258071402,-14.45249642921835,-2.2349793183471505
+"C vEpiSet complete rejection, equal volume",main,base -> chosen,-15.565533461620703,-24.885094632129693,-8.830810586447756
+"C vEpiSet complete rejection, equal volume",main,plain -> chosen,-7.808424203549301,-11.468613702085797,-4.666872583702259
+B amplitude,eegnet,TUAR-only: units without discharges under 20 uV rejected (%),9.188239762010255,,
+B amplitude,eegnet,TUAR-only: units without discharges of 120 uV or more rejected (%),90.27715953005793,,
+B amplitude,eegnet,TUAR-only: units without discharges rejected (%),40.03165280665281,,
+B amplitude,eegnet,TUAR-only: clean TUAR units rejected (%),15.634177052008729,,
+B amplitude,eegnet,"TUAR-only: clean TUAR units rejected, vEpiSet amplitudes (%)",43.014895309273804,,
+B amplitude,eegnet,TUAR-only: median amplitude of rejected events,214.77499389648438,,
+B amplitude,eegnet,TUAR-only: median amplitude of kept events,77.08125305175781,,
+B amplitude,eegnet,joint: units without discharges under 20 uV rejected (%),14.923412874232547,,
+B amplitude,eegnet,joint: units without discharges of 120 uV or more rejected (%),84.20223897950369,,
+B amplitude,eegnet,joint: units without discharges rejected (%),40.17008835758836,,
+B amplitude,eegnet,joint: clean TUAR units rejected (%),16.80760247255082,,
+B amplitude,eegnet,"joint: clean TUAR units rejected, vEpiSet amplitudes (%)",41.55546532475306,,
+B amplitude,eegnet,joint: median amplitude of rejected events,183.2624969482422,,
+B amplitude,eegnet,joint: median amplitude of kept events,114.34687805175781,,
+"C vEpiSet complete rejection, equal volume",eegnet,base -> plain,-17.883258499037847,-24.645765774809117,-9.688102027050702
+"C vEpiSet complete rejection, equal volume",eegnet,base -> chosen,-30.814624759461196,-43.013051324726554,-16.448149107391064
+"C vEpiSet complete rejection, equal volume",eegnet,plain -> chosen,-12.931366260423347,-18.85885577930264,-6.485476510864078
+B amplitude,shallow,TUAR-only: units without discharges under 20 uV rejected (%),5.820938034052787,,
+B amplitude,shallow,TUAR-only: units without discharges of 120 uV or more rejected (%),91.48656280104973,,
+B amplitude,shallow,TUAR-only: units without discharges rejected (%),37.09823284823285,,
+B amplitude,shallow,TUAR-only: clean TUAR units rejected (%),14.112939900714746,,
+B amplitude,shallow,"TUAR-only: clean TUAR units rejected, vEpiSet amplitudes (%)",41.81303603859088,,
+B amplitude,shallow,TUAR-only: median amplitude of rejected events,228.2687530517578,,
+B amplitude,shallow,TUAR-only: median amplitude of kept events,73.80781555175781,,
+B amplitude,shallow,joint: units without discharges under 20 uV rejected (%),9.612950186720678,,
+B amplitude,shallow,joint: units without discharges of 120 uV or more rejected (%),86.42305860988385,,
+B amplitude,shallow,joint: units without discharges rejected (%),37.604885654885656,,
+B amplitude,shallow,joint: clean TUAR units rejected (%),14.240245064133115,,
+B amplitude,shallow,"joint: clean TUAR units rejected, vEpiSet amplitudes (%)",39.32680879558396,,
+B amplitude,shallow,joint: median amplitude of rejected events,183.06875610351562,,
+B amplitude,shallow,joint: median amplitude of kept events,109.9312515258789,,
+"C vEpiSet complete rejection, equal volume",shallow,base -> plain,-4.900577293136621,-8.21815178452897,-2.4716231373043906
+"C vEpiSet complete rejection, equal volume",shallow,base -> chosen,-31.763951250801796,-44.439674931321285,-17.56466377873428
+"C vEpiSet complete rejection, equal volume",shallow,plain -> chosen,-26.863373957665175,-39.554763549919635,-12.76433111195869
+B amplitude,conformer,TUAR-only: units without discharges under 20 uV rejected (%),6.079498702449522,,
+B amplitude,conformer,TUAR-only: units without discharges of 120 uV or more rejected (%),78.18423412948877,,
+B amplitude,conformer,TUAR-only: units without discharges rejected (%),29.380535343035348,,
+B amplitude,conformer,TUAR-only: clean TUAR units rejected (%),16.559702807911755,,
+B amplitude,conformer,"TUAR-only: clean TUAR units rejected, vEpiSet amplitudes (%)",41.443176439183986,,
+B amplitude,conformer,TUAR-only: median amplitude of rejected events,219.2937469482422,,
+B amplitude,conformer,TUAR-only: median amplitude of kept events,98.23124694824219,,
+B amplitude,conformer,joint: units without discharges under 20 uV rejected (%),15.805114247737198,,
+B amplitude,conformer,joint: units without discharges of 120 uV or more rejected (%),81.73825421608034,,
+B amplitude,conformer,joint: units without discharges rejected (%),38.5537681912682,,
+B amplitude,conformer,joint: clean TUAR units rejected (%),18.379365442938823,,
+B amplitude,conformer,"joint: clean TUAR units rejected, vEpiSet amplitudes (%)",41.425373770184905,,
+B amplitude,conformer,joint: median amplitude of rejected events,187.4250030517578,,
+B amplitude,conformer,joint: median amplitude of kept events,105.2874984741211,,
+"C vEpiSet complete rejection, equal volume",conformer,base -> plain,-1.0134701731879403,-7.176861226152443,4.604901676126917
+"C vEpiSet complete rejection, equal volume",conformer,base -> chosen,-8.223220012828733,-16.478263961444704,-0.3713359112797316
+"C vEpiSet complete rejection, equal volume",conformer,plain -> chosen,-7.209749839640793,-9.948948310322024,-4.2963506794831785
+D TUEV threshold,cnn,separate recordings: TUAR-only,16.289692519394027,,
+D TUEV threshold,cnn,separate recordings: joint,0.7431241812693239,,
+D TUEV threshold,cnn,separate recordings: reduction (interval: splits),15.546568338124702,5.465420307525571,27.87109235123587
+D TUEV threshold,cnn,separate recordings: share of splits with a reduction (%),100.0,,
+D TUEV threshold,cnn,"TUAR validation threshold: reduction, patient bootstrap",23.985849056603776,15.011206896551723,33.0746912645853
+D TUEV threshold,cnn,"TUAR validation threshold: reduction, hierarchical bootstrap",23.985849056603776,11.594419269380927,38.549501018681575
+D TUEV threshold,cnn,"TUAR validation threshold: artifact sensitivity, TUAR-only",88.32179009057006,,
+D TUEV threshold,cnn,"TUAR validation threshold: artifact sensitivity, joint",87.28822589238146,,
+D TUEV threshold,main,separate recordings: TUAR-only,12.046280626097777,,
+D TUEV threshold,main,separate recordings: joint,2.1225026343822173,,
+D TUEV threshold,main,separate recordings: reduction (interval: splits),9.92377799171556,1.1757371277688133,23.430249693000412
+D TUEV threshold,main,separate recordings: share of splits with a reduction (%),100.0,,
+D TUEV threshold,main,"TUAR validation threshold: reduction, patient bootstrap",11.745283018867923,4.867228306221476,20.487854654056743
+D TUEV threshold,main,"TUAR validation threshold: reduction, hierarchical bootstrap",11.745283018867923,1.5312949936237608,25.522287600182523
+D TUEV threshold,main,"TUAR validation threshold: artifact sensitivity, TUAR-only",84.99733617474693,,
+D TUEV threshold,main,"TUAR validation threshold: artifact sensitivity, joint",85.2317527970165,,
+D TUEV threshold,eegnet,separate recordings: TUAR-only,14.77966430745259,,
+D TUEV threshold,eegnet,separate recordings: joint,3.328690254495438,,
+D TUEV threshold,eegnet,separate recordings: reduction (interval: splits),11.450974052957148,2.6009373617089757,26.02317331658586
+D TUEV threshold,eegnet,separate recordings: share of splits with a reduction (%),100.0,,
+D TUEV threshold,eegnet,"TUAR validation threshold: reduction, patient bootstrap",13.39622641509434,8.608475517664054,18.246755119159964
+D TUEV threshold,eegnet,"TUAR validation threshold: reduction, hierarchical bootstrap",13.39622641509434,7.22386813024356,20.728922542204568
+D TUEV threshold,eegnet,"TUAR validation threshold: artifact sensitivity, TUAR-only",82.40809802876932,,
+D TUEV threshold,eegnet,"TUAR validation threshold: artifact sensitivity, joint",81.92860948321791,,
+D TUEV threshold,shallow,separate recordings: TUAR-only,12.912266428546939,,
+D TUEV threshold,shallow,separate recordings: joint,2.481162093444074,,
+D TUEV threshold,shallow,separate recordings: reduction (interval: splits),10.431104335102864,1.1228101751859854,25.821632291879368
+D TUEV threshold,shallow,separate recordings: share of splits with a reduction (%),100.0,,
+D TUEV threshold,shallow,"TUAR validation threshold: reduction, patient bootstrap",11.320754716981131,6.828627313477986,15.991853517000626
+D TUEV threshold,shallow,"TUAR validation threshold: reduction, hierarchical bootstrap",11.320754716981131,6.209281680385732,17.307540414851992
+D TUEV threshold,shallow,"TUAR validation threshold: artifact sensitivity, TUAR-only",82.29088971763453,,
+D TUEV threshold,shallow,"TUAR validation threshold: artifact sensitivity, joint",83.24986680873735,,
+D TUEV threshold,conformer,separate recordings: TUAR-only,10.576174292422335,,
+D TUEV threshold,conformer,separate recordings: joint,6.338167976280932,,
+D TUEV threshold,conformer,separate recordings: reduction (interval: splits),4.238006316141405,-1.1260886172650877,11.7573460413255
+D TUEV threshold,conformer,separate recordings: share of splits with a reduction (%),93.5,,
+D TUEV threshold,conformer,"TUAR validation threshold: reduction, patient bootstrap",5.306603773584907,-0.5981173231231647,12.222374679839001
+D TUEV threshold,conformer,"TUAR validation threshold: reduction, hierarchical bootstrap",5.306603773584907,-1.457841985207714,13.102100005462535
+D TUEV threshold,conformer,"TUAR validation threshold: artifact sensitivity, TUAR-only",82.41875332978157,,
+D TUEV threshold,conformer,"TUAR validation threshold: artifact sensitivity, joint",81.08684070324988,,

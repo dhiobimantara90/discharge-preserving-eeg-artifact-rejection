@@ -1,0 +1,67 @@
+metric,arch,model,value,ci_lo,ci_hi,folds,p_boot,p_holm
+"TUEV epileptiform events, complete rejection",cnn,TUAR-only,0.13530571992110454,0.07958200192361164,0.19474468136427214,5.0,,
+"TUEV epileptiform events, complete rejection",cnn,joint,0.005325443786982248,0.0011235692288287908,0.012235294117647058,5.0,,
+"TUEV epileptiform events, complete rejection",conformer,TUAR-only,0.11025641025641027,0.0678595890410959,0.16139424386833431,5.0,,
+"TUEV epileptiform events, complete rejection",conformer,joint,0.08461538461538462,0.05247121615992936,0.12421111004723599,5.0,,
+"TUEV epileptiform events, complete rejection",eegnet,TUAR-only,0.1708086785009862,0.1200807453416149,0.2281854667573684,5.0,,
+"TUEV epileptiform events, complete rejection",eegnet,joint,0.04201183431952663,0.018669510478791593,0.07285885712914297,5.0,,
+"TUEV epileptiform events, complete rejection",energy,hf,0.015779092702169626,0.006260901162790699,0.025052846512784593,5.0,,
+"TUEV epileptiform events, complete rejection",energy,maxabs,0.5216962524654832,0.41516094727070557,0.6257246767550451,5.0,,
+"TUEV epileptiform events, complete rejection",main,TUAR-only,0.11282051282051282,0.050943285499158476,0.1871848707225651,5.0,,
+"TUEV epileptiform events, complete rejection",main,joint,0.021301775147928994,0.009307353711438511,0.035122750903759874,5.0,,
+"TUEV epileptiform events, complete rejection",shallow,TUAR-only,0.14871794871794872,0.10044887911166982,0.20065952380952382,5.0,,
+"TUEV epileptiform events, complete rejection",shallow,joint,0.02781065088757396,0.009769369526502284,0.05158265493023856,5.0,,
+"TUEV epileptiform events, complete rejection",main,DIFF joint - TUAR-only,-0.09151873767258382,-0.1676542781303315,-0.03285050177095632,,0.0001,0.0005
+"TUEV epileptiform events, complete rejection",cnn,DIFF joint - TUAR-only,-0.1299802761341223,-0.18914519404045788,-0.07541709067469939,,0.0001,0.0005
+"TUEV epileptiform events, complete rejection",eegnet,DIFF joint - TUAR-only,-0.12879684418145956,-0.17073869641808573,-0.08965466181025972,,0.0001,0.0005
+"TUEV epileptiform events, complete rejection",shallow,DIFF joint - TUAR-only,-0.12090729783037475,-0.16380262432208842,-0.0802851256470474,,0.0001,0.0005
+"TUEV epileptiform events, complete rejection",conformer,DIFF joint - TUAR-only,-0.025641025641025647,-0.07149975709195674,0.016928514154319535,,0.2504,0.2504
+"TUEV epileptiform events, complete rejection",main,DIFF joint - energy hf,0.005522682445759368,-0.0066135862119882215,0.017361930275468812,,0.3816,0.3816
+"TUEV epileptiform events, complete rejection",cnn,DIFF joint - energy hf,-0.010453648915187378,-0.020197068721650488,-0.00020635086453050917,,0.0474,0.1422
+"TUEV epileptiform events, complete rejection",eegnet,DIFF joint - energy hf,0.026232741617357006,0.004670619851288451,0.05401112944367964,,0.01,0.04
+"TUEV epileptiform events, complete rejection",shallow,DIFF joint - energy hf,0.012031558185404335,-0.0029075979008551275,0.03231557449268007,,0.1476,0.2952
+"TUEV epileptiform events, complete rejection",conformer,DIFF joint - energy hf,0.068836291913215,0.0381782654122258,0.1053801981512013,,0.0001,0.0005
+"TUEV epileptiform events, any-channel rejection",cnn,TUAR-only,0.5209072978303747,0.41997716606688135,0.6121510209215547,5.0,,
+"TUEV epileptiform events, any-channel rejection",cnn,joint,0.13234714003944772,0.08677087536896896,0.17865205992509364,5.0,,
+"TUEV epileptiform events, any-channel rejection",conformer,TUAR-only,0.2980276134122288,0.23123279321781673,0.373237899796397,5.0,,
+"TUEV epileptiform events, any-channel rejection",conformer,joint,0.2057199211045365,0.15670923365427677,0.2540098764525545,5.0,,
+"TUEV epileptiform events, any-channel rejection",eegnet,TUAR-only,0.4220907297830375,0.34520790432345394,0.49063811145459646,5.0,,
+"TUEV epileptiform events, any-channel rejection",eegnet,joint,0.08619329388560157,0.051975458251578344,0.1262096188747731,5.0,,
+"TUEV epileptiform events, any-channel rejection",energy,hf,0.2514792899408284,0.1415921686928111,0.3643302817871783,5.0,,
+"TUEV epileptiform events, any-channel rejection",energy,maxabs,0.9289940828402367,0.8855717247097844,0.9647775868652156,5.0,,
+"TUEV epileptiform events, any-channel rejection",main,TUAR-only,0.34082840236686396,0.2349328458974948,0.44625247074141355,5.0,,
+"TUEV epileptiform events, any-channel rejection",main,joint,0.11183431952662722,0.0825315504406834,0.14146876819061133,5.0,,
+"TUEV epileptiform events, any-channel rejection",shallow,TUAR-only,0.3942800788954635,0.3037539802431836,0.4785642668767889,5.0,,
+"TUEV epileptiform events, any-channel rejection",shallow,joint,0.06390532544378699,0.03626345650276404,0.09400258985244549,5.0,,
+"TUEV epileptiform events, any-channel rejection",main,DIFF joint - TUAR-only,-0.22899408284023676,-0.32003375695965275,-0.1351490785694413,,0.0001,0.0005
+"TUEV epileptiform events, any-channel rejection",cnn,DIFF joint - TUAR-only,-0.388560157790927,-0.4536826084227704,-0.31525394371159043,,0.0001,0.0005
+"TUEV epileptiform events, any-channel rejection",eegnet,DIFF joint - TUAR-only,-0.3358974358974359,-0.40333087255161726,-0.2610263060126451,,0.0001,0.0005
+"TUEV epileptiform events, any-channel rejection",shallow,DIFF joint - TUAR-only,-0.33037475345167655,-0.40731466562709756,-0.2469912022565778,,0.0001,0.0005
+"TUEV epileptiform events, any-channel rejection",conformer,DIFF joint - TUAR-only,-0.09230769230769229,-0.17489988954866953,-0.016118981525797067,,0.0176,0.0176
+"TUEV epileptiform events, any-channel rejection",main,DIFF joint - energy hf,-0.1396449704142012,-0.24111011540510838,-0.04193154853848834,,0.0014,0.0042
+"TUEV epileptiform events, any-channel rejection",cnn,DIFF joint - energy hf,-0.11913214990138069,-0.20484611841973527,-0.03483283535957142,,0.0038,0.0076
+"TUEV epileptiform events, any-channel rejection",eegnet,DIFF joint - energy hf,-0.16528599605522684,-0.27511926585856855,-0.058599929617498187,,0.0008,0.0032
+"TUEV epileptiform events, any-channel rejection",shallow,DIFF joint - energy hf,-0.18757396449704142,-0.28938867291640413,-0.08903724460839958,,0.0001,0.0005
+"TUEV epileptiform events, any-channel rejection",conformer,DIFF joint - energy hf,-0.04575936883629192,-0.1403305592131177,0.05153310336265607,,0.3974,0.3974
+"TUAR seizure time, complete rejection",cnn,TUAR-only,0.011706829408822573,0.0015057761084934316,0.07075488246146316,5.0,,
+"TUAR seizure time, complete rejection",cnn,joint,0.008544097979835618,0.0009921187450697162,0.07006181914893625,5.0,,
+"TUAR seizure time, complete rejection",conformer,TUAR-only,0.07225149748055398,0.0273403990959695,0.15446118640142661,5.0,,
+"TUAR seizure time, complete rejection",conformer,joint,0.14845499267044324,0.06913975563414516,0.29062416475940744,5.0,,
+"TUAR seizure time, complete rejection",eegnet,TUAR-only,0.15829888717775567,0.1045687608902596,0.27110027986895885,5.0,,
+"TUAR seizure time, complete rejection",eegnet,joint,0.1501194482286507,0.07633052238354095,0.33030957868337557,5.0,,
+"TUAR seizure time, complete rejection",energy,hf,0.02822189829498164,0.0059497708028246965,0.1263990496235663,5.0,,
+"TUAR seizure time, complete rejection",energy,maxabs,0.03766824626894848,0.011538291261364655,0.14226386363999366,5.0,,
+"TUAR seizure time, complete rejection",main,TUAR-only,0.04534322876959923,0.019050103671825858,0.1221825053846719,5.0,,
+"TUAR seizure time, complete rejection",main,joint,0.043986600406795175,0.01604608104780895,0.12042099535100671,5.0,,
+"TUAR seizure time, complete rejection",shallow,TUAR-only,0.15147162202061407,0.07860641933932169,0.314110488269508,5.0,,
+"TUAR seizure time, complete rejection",shallow,joint,0.14116295565982323,0.06574956046369038,0.3035030073578171,5.0,,
+"TUAR seizure time, complete rejection",main,DIFF joint - TUAR-only,-0.0013566283628040562,-0.027586462464363828,0.02986831453852206,,0.9608,1.0
+"TUAR seizure time, complete rejection",cnn,DIFF joint - TUAR-only,-0.0031627314289869556,-0.007276292350807324,0.00037202477027879034,,0.1182,0.4728
+"TUAR seizure time, complete rejection",eegnet,DIFF joint - TUAR-only,-0.008179438949104972,-0.045923299484450744,0.08375651413494344,,0.806,1.0
+"TUAR seizure time, complete rejection",shallow,DIFF joint - TUAR-only,-0.010308666360790836,-0.07345756328245284,0.03670071940804558,,0.6328,1.0
+"TUAR seizure time, complete rejection",conformer,DIFF joint - TUAR-only,0.07620349518988925,0.008804670689129728,0.19549722940683684,,0.0254,0.127
+"TUAR seizure time, complete rejection",main,DIFF joint - energy hf,0.015764702111813536,-0.017775914561027565,0.03802352881215677,,0.2186,0.2186
+"TUAR seizure time, complete rejection",cnn,DIFF joint - energy hf,-0.019677800315146023,-0.06369744476897797,-0.003480250285328595,,0.0122,0.0244
+"TUAR seizure time, complete rejection",eegnet,DIFF joint - energy hf,0.12189754993366905,0.05962500079403646,0.23909320041649307,,0.0001,0.0005
+"TUAR seizure time, complete rejection",shallow,DIFF joint - energy hf,0.11294105736484158,0.048119614085320325,0.22643902190013487,,0.0001,0.0005
+"TUAR seizure time, complete rejection",conformer,DIFF joint - energy hf,0.12023309437546159,0.04604239058916632,0.2323019663562814,,0.0001,0.0005

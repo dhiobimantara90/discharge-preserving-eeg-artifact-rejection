@@ -1,0 +1,7 @@
+metric,model,value,ci_lo,ci_hi,p_boot
+"TUEV events, complete rejection",proposed,0.589622641509434,0.09999687890137329,1.3885205989857257,
+"TUEV events, complete rejection",no partial-label term,0.6603773584905661,0.16237298275948478,1.2473151263275943,
+"TUEV events, complete rejection",DIFF ablation - proposed,,-0.43344072759613067,0.6129465337416743,0.859
+"TUEV events, any-channel rejection",proposed,13.726415094339622,8.004054054054055,19.44075713092203,
+"TUEV events, any-channel rejection",no partial-label term,12.995283018867926,7.83550525555938,18.085157900159704,
+"TUEV events, any-channel rejection",DIFF ablation - proposed,,-2.084412259527466,0.6738936437756047,0.3466

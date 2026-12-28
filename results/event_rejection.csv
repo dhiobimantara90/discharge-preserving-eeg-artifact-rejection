@@ -1,0 +1,41 @@
+dataset,metric,model,value,n_events,ci_lo,ci_hi,p_boot
+tuev,epileptiform events lost (all channels rejected),main | w val,0.01745283018867925,848.0,,,
+tuev,epileptiform events lost (all channels rejected),main | w 0.25,0.013679245283018868,848.0,,,
+tuev,epileptiform events lost (all channels rejected),main | plain,0.04764150943396227,848.0,,,
+tuev,epileptiform events lost (all channels rejected),TUAR-only | plain,0.10872641509433963,848.0,,,
+tuev,epileptiform events lost (all channels rejected),energy hf,0.01650943396226415,848.0,,,
+tuev,epileptiform events lost (all channels rejected),energy maxabs,0.5389150943396226,848.0,,,
+tuev,epileptiform events lost (all channels rejected),DIFF main | w val - TUAR-only | plain,-0.09127358490566037,,-0.18123469811505874,-0.02234248961906483,0.0005
+tuev,epileptiform events lost (all channels rejected),DIFF main | w val - energy hf,0.0009433962264150976,,-0.010568672155618788,0.012155601298950745,0.865
+tuev,epileptiform events lost (all channels rejected),DIFF main | w 0.25 - TUAR-only | plain,-0.09504716981132076,,-0.18424283364893876,-0.024991835994194522,0.0005
+tuev,epileptiform events lost (all channels rejected),DIFF main | w 0.25 - energy hf,-0.0028301886792452824,,-0.013220480893539933,0.0076037785191258415,0.611
+tuev,epileptiform events touched (>= 1 channel rejected),main | w val,0.1,848.0,,,
+tuev,epileptiform events touched (>= 1 channel rejected),main | w 0.25,0.07028301886792453,848.0,,,
+tuev,epileptiform events touched (>= 1 channel rejected),main | plain,0.18443396226415093,848.0,,,
+tuev,epileptiform events touched (>= 1 channel rejected),TUAR-only | plain,0.3150943396226415,848.0,,,
+tuev,epileptiform events touched (>= 1 channel rejected),energy hf,0.25943396226415094,848.0,,,
+tuev,epileptiform events touched (>= 1 channel rejected),energy maxabs,0.9268867924528303,848.0,,,
+tuev,epileptiform events touched (>= 1 channel rejected),DIFF main | w val - TUAR-only | plain,-0.2150943396226415,,-0.33566450478179627,-0.10022887323943663,0.0005
+tuev,epileptiform events touched (>= 1 channel rejected),DIFF main | w val - energy hf,-0.15943396226415094,,-0.2785644901323082,-0.03966110198868831,0.006
+tuev,epileptiform events touched (>= 1 channel rejected),DIFF main | w 0.25 - TUAR-only | plain,-0.24481132075471695,,-0.3772762487837907,-0.12072383249188606,0.0005
+tuev,epileptiform events touched (>= 1 channel rejected),DIFF main | w 0.25 - energy hf,-0.1891509433962264,,-0.3231073046803384,-0.059571252478696615,0.0005
+tuar,seizure time lost (all seizure channels rejected),main | w val,0.06022156675654947,30.0,,,
+tuar,seizure time lost (all seizure channels rejected),main | w 0.25,0.05898968992310152,30.0,,,
+tuar,seizure time lost (all seizure channels rejected),main | plain,0.07426211716111047,30.0,,,
+tuar,seizure time lost (all seizure channels rejected),TUAR-only | plain,0.0725437951622426,30.0,,,
+tuar,seizure time lost (all seizure channels rejected),energy hf,0.026451603707256893,30.0,,,
+tuar,seizure time lost (all seizure channels rejected),energy maxabs,0.059631887978402395,30.0,,,
+tuar,seizure time lost (all seizure channels rejected),DIFF main | w val - TUAR-only | plain,-0.01232222840569313,,-0.0546749451688654,0.03917411512305893,0.666
+tuar,seizure time lost (all seizure channels rejected),DIFF main | w val - energy hf,0.033769963049292584,,0.0015251182725706854,0.0976027915725696,0.035
+tuar,seizure time lost (all seizure channels rejected),DIFF main | w 0.25 - TUAR-only | plain,-0.013554105239141086,,-0.05489611165827722,0.036919335037217824,0.612
+tuar,seizure time lost (all seizure channels rejected),DIFF main | w 0.25 - energy hf,0.03253808621584463,,-5.822612118396689e-05,0.09601958030503435,0.051
+tuar,seizure events lost (>= 50 % of time),main | w val,0.04351046698872786,30.0,,,
+tuar,seizure events lost (>= 50 % of time),main | w 0.25,0.04351046698872786,30.0,,,
+tuar,seizure events lost (>= 50 % of time),main | plain,0.06331723027375201,30.0,,,
+tuar,seizure events lost (>= 50 % of time),TUAR-only | plain,0.05013962084614258,30.0,,,
+tuar,seizure events lost (>= 50 % of time),energy hf,0.02519396867222954,30.0,,,
+tuar,seizure events lost (>= 50 % of time),energy maxabs,0.041490264968525835,30.0,,,
+tuar,seizure events lost (>= 50 % of time),DIFF main | w val - TUAR-only | plain,-0.006629153857414721,,-0.0860767017285008,0.032198831386621635,0.662
+tuar,seizure events lost (>= 50 % of time),DIFF main | w val - energy hf,0.01831649831649832,,-0.07124181553653006,0.07644006044801482,0.599
+tuar,seizure events lost (>= 50 % of time),DIFF main | w 0.25 - TUAR-only | plain,-0.006629153857414721,,-0.0860767017285008,0.032198831386621635,0.662
+tuar,seizure events lost (>= 50 % of time),DIFF main | w 0.25 - energy hf,0.01831649831649832,,-0.07124181553653006,0.07644006044801482,0.599
